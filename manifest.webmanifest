@@ -1,0 +1,11 @@
+{
+  "name": "VoxVision SeoulBus",
+  "short_name": "VoxVision",
+  "description": "Seoul bus visual LED and voice announcement web app.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#05070b",
+  "theme_color": "#05070b",
+  "orientation": "any",
+  "lang": "ko-KR"
+}
